@@ -1634,6 +1634,7 @@ textarea {
   position: absolute;
   inset: 0;
   height: 100%;
+  width: 100%;
   border: 0;
   margin: auto;
 }
@@ -1712,7 +1713,6 @@ textarea {
 @media (max-width: 900px) {
   .video-card.is-featured .video-card__thumb {
     aspect-ratio: 16 / 9;
-    min-height: 0;
   }
 }
 
